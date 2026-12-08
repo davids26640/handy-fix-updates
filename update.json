@@ -1,8 +1,8 @@
 {
-  "version": "q14",
-  "time": 1796742840,
-  "url": "https://raw.githubusercontent.com/davids26640/handy-fix-updates/main/bundles/q14.zip",
-  "checksum": "59706fa317825d331e58d92ab5e3d6b038dbbf145405a26af44fd41c3ed182ec",
+  "version": "q15",
+  "time": 1796756423,
+  "url": "https://raw.githubusercontent.com/davids26640/handy-fix-updates/main/bundles/q15.zip",
+  "checksum": "ff7a4016abfe58ab4684f8b398e5c5855e5b1157006f74bb474e7167f6edb18d",
   "note": "",
-  "commit": "5bf1f80"
+  "commit": "0b560aa"
 }
